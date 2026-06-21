@@ -1,4 +1,4 @@
-<h1 align="center">こんにちは、Hayato Ojima です 👋</h1>
+<h1 align="center">👋👋👋👋👋👋👋👋</h1>
 
 <p align="center">
 情報系専攻の大学院生。<br>
