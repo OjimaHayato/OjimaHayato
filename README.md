@@ -51,15 +51,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OjimaHayato&show_icons=true&hide_border=true&theme=default" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OjimaHayato&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
-</p>
-
----
-
 <p align="center">
   <a href="https://github.com/OjimaHayato">
     <img src="https://komarev.com/ghpvc/?username=OjimaHayato&style=flat&color=blue" alt="Profile views" />
