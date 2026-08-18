@@ -1,58 +1,51 @@
-<h1 align="center">👋👋👋👋👋👋👋👋</h1>
+<div align="center">
 
-<p align="center">
-情報系専攻の大学院生。<br>
-  AI関連の研究、開発の長期インターンをしています。
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=200&section=header&text=Hayato%20Ojima&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Graduate%20Student%20/%20Engineer%20Intern&descAlignY=58&descSize=16" width="100%" alt="header" />
+
+<img src="https://readme-typing-svg.demolab.com/?font=Noto+Sans+JP&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&height=45&lines=%E6%83%85%E5%A0%B1%E7%B3%BB%E5%B0%82%E6%94%BB%E3%81%AE%E5%A4%A7%E5%AD%A6%E9%99%A2%E7%94%9F;Engineer%20Intern" alt="intro" />
+
+<p>
+  <img src="https://img.shields.io/badge/Engineer_Intern-2563EB?style=for-the-badge" alt="Intern" />
+  <img src="https://img.shields.io/badge/Research-Graph_Generation_AI-7C3AED?style=for-the-badge" alt="Research" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Engineer_Intern-futurelabo-2563EB?style=flat" alt="Intern" />
-  <img src="https://img.shields.io/badge/Research-Graph_Generation_AI-7C3AED?style=flat" alt="Research" />
-</p>
+</div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:7C3AED&height=3&section=header" width="100%" alt="divider" />
 
-### 🌱 About me
-- 📫 連絡先: **ojimahayato140409@gmail.com**
+## 🌱 About
 
----
+<table>
+  <tr><td width="60" align="center">🎓</td><td>情報系専攻の大学院生</td></tr>
+  <tr><td align="center">💼</td><td>エンジニアインターン</td></tr>
+  <tr><td align="center">📫</td><td><a href="mailto:ojimahayato140409@gmail.com">ojimahayato140409@gmail.com</a></td></tr>
+</table>
 
-### 🧰 Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:7C3AED&height=3&section=header" width="100%" alt="divider" />
+
+## 🧰 Tech Stack
+
+<div align="center">
 
 **Languages**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,php,js,ts,c,html,css&perline=7" alt="languages" />
+
+`Python` `PHP` `JavaScript` `TypeScript` `C` `HTML5` `CSS3`
 
 **Frameworks / Libraries**
 
-<p>
-  <img src="https://img.shields.io/badge/CakePHP-D33C43?style=flat&logo=cakephp&logoColor=white" alt="CakePHP" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,pytorch,tensorflow&perline=4" alt="frameworks" />
+<img src="https://img.shields.io/badge/CakePHP-D33C43?style=for-the-badge&logo=cakephp&logoColor=white" alt="CakePHP" />
+
+`React` `Next.js` `PyTorch` `TensorFlow` `CakePHP`
 
 **Tools / Environment**
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white" alt="GitLab" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode&perline=5" alt="tools" />
 
----
+`Git` `GitHub` `GitLab` `Linux` `VS Code`
 
-<p align="center">
-  <a href="https://github.com/OjimaHayato">
-    <img src="https://komarev.com/ghpvc/?username=OjimaHayato&style=flat&color=blue" alt="Profile views" />
-  </a>
-</p>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=120&section=footer" width="100%" alt="footer" />
